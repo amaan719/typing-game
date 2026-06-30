@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/typing-game/static/css/main.a081cb75.css",
+    "main.js": "/typing-game/static/js/main.a09ac7b7.js",
+    "static/js/453.ce59f959.chunk.js": "/typing-game/static/js/453.ce59f959.chunk.js",
+    "index.html": "/typing-game/index.html",
+    "main.a081cb75.css.map": "/typing-game/static/css/main.a081cb75.css.map",
+    "main.a09ac7b7.js.map": "/typing-game/static/js/main.a09ac7b7.js.map",
+    "453.ce59f959.chunk.js.map": "/typing-game/static/js/453.ce59f959.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a081cb75.css",
+    "static/js/main.a09ac7b7.js"
+  ]
+}
